@@ -15,3 +15,5 @@ I'm building practical skills for a Tier 1 SOC analyst role. This portfolio docu
 ## Learning goals
 
 Develop practical skills in SIEM triage, Windows and Linux logs, network traffic analysis, and incident reporting. My [SOC career plan](SOC_Career_Plan.md) outlines the next steps.
+
+The [portfolio improvement notes](PORTFOLIO_IMPROVEMENT.md) prioritize the practical work and evidence to add next.
