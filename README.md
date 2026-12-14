@@ -2,6 +2,8 @@
 
 I'm building practical skills for a Tier 1 SOC analyst role. This portfolio documents my training, investigations, and security projects as I complete them.
 
+[Visit my portfolio](https://wendy0005.github.io/cybersecurity-portfolio/) · [Try the interactive login investigation](https://wendy0005.github.io/cybersecurity-portfolio/#projects) using fictional sign-in records.
+
 ## Certification
 
 - **GitHub Foundations** — earned July 16, 2026. See [certification details](certifications/github-foundations.md).
